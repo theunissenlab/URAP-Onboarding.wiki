@@ -1,0 +1,48 @@
+# Things to do to get set up in the lab
+
+1. Create a GitHub account if you don't have one and get added to the [lab github](https://github.com/theunissenlab) by a current member. If you're reading this you probably already have access.
+
+1. Bookmark this wiki: [https://github.com/theunissenlab/lab-documentation/wiki](https://github.com/theunissenlab/lab-documentation/wiki)
+
+1. Get added to [Slack](https://theunissenlab.slack.com). Ask Bill or Kevin or Lily. Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
+
+1. Request [key card access to LKS](http://neuroscience.berkeley.edu/wp-content/uploads/2016/07/LKSC-Access-Request-Form.pdf). Ask for access to **Room 265** (bays 19 and 20), **basement**, and **floors 2 and 3** (for lab meetings). Fill out the form, have Bill or Frederic sign it, and bring it to the first floor to the building manager (Kris).
+
+1. Get a user account and password on the lab network. Get someone with zebra access to [[set up your account | Network-Admin#1-adding-a-new-user-account]], and [[set up your VPN access|Connecting-to-the-lab-VPN]] for your own convenience if you want to connect from home.
+
+1. Ask Frederic or Bill for access to the [lab's Google calendar](https://github.com/theunissenlab/lab-documentation/wiki/Calendars).
+
+1. Ask Frederic to get added to lab email list.
+
+1. Other lab related documentation can be found in [[google drive|Google-Drive]]. You'll probably need to be given access to these as well.
+
+1. You'll need to take a slew of online safety trainings, even if you're not working with any chemicals. Most of these are available at the [UC Learning Center Website](https://uc.sumtotal.host/Core/dash/home?domain=4) The requirements change over time, so you'll have to see what seems necessary. It might include:
+
+    -Lab Safety Fundamentals
+
+    -Hazardous Waste Program
+
+    -Spill Response
+
+    -Workplace Safety Program (EH&S 502)
+
+    -Biosafety 201 (if working with viruses)
+
+    -Something about hackers
+
+### Wetlab only- do these only if you will be working with animals or chemicals:
+
+1. [Get access to animal facility in NAF](https://www.olac.berkeley.edu/sites/default/files/forms/general_access_form.pdf). This scavenger hunt may take a few weeks so start early. 
+This step includes: 
+    - An [online safety course](https://jwas.ehs.berkeley.edu/lmsi/?searchText=ehs%20205) (EHS 205) 
+    - Another online [course thing (working with the IACUC)](https://acuc.berkeley.edu/citi_guide.pdf). (CITI training) 
+    - You are required to participate in the Animal Occupational Health and Safety Program via the on-line Occupational Health Surveillance System (OHSS, https://ehs.ucop.edu/ohss.  See the Occupational Health website (http://www.acuc.berkeley.edu/occupationalhealth.html) for more information, including instructions on how to complete this requirement.
+    - You will need to take a NAF orientation as well, and you will also need to give an emergency phone number for the lab's Animal Use Protocol.
+
+1. Get a lab coat (PPE). This involves logging in to LHAT and taking a short online course, instructions here: (https://ehs.berkeley.edu/ppe/how-do-i-get-my-lab-coat-safety-glasses-or-splash-goggles)
+
+1. Read and sign the Chemical Hygiene Safety Plan (located just to the left of the door in room 123D).
+
+1. We may also need to take compressed gas safety courses but it's not yet clear (as of 04/21)- [EHS 111 Compressed Gas Safety](https://app.ehs.berkeley.edu/lmsi/?searchText=EHS%20111) and [EHS 112 Pressure Safety Awareness](https://app.ehs.berkeley.edu/lmsi/?searchText=EHS%20112).
+
+1. Someone will need to make you a risk assessment, which happens at ehs.ucop.edu
