@@ -8,9 +8,9 @@
 
 1. Request [key card access to LKS](http://neuroscience.berkeley.edu/wp-content/uploads/2016/07/LKSC-Access-Request-Form.pdf). Ask for access to **Room 265** (bays 19 and 20), **basement**, and **floors 2 and 3** (for lab meetings). Fill out the form, have Bill or Frederic sign it, and bring it to the first floor to the building manager (Kris).
 
-1. Get a user account and password on the lab network. Get someone with zebra access to [[set up your account | Network-Admin#1-adding-a-new-user-account]], and [[set up your VPN access|Connecting-to-the-lab-VPN]] for your own convenience if you want to connect from home.
+1. Get a user account and password on the lab network. Get someone with zebra access to set up your account, and set up your VPN access for your own convenience if you want to connect from home.
 
-1. Ask Frederic or Bill for access to the [lab's Google calendar](https://github.com/theunissenlab/lab-documentation/wiki/Calendars).
+1. Ask Frederic or Bill for access to the lab's Google calendar.
 
 1. Ask Frederic to get added to lab email list.
 
