@@ -1,7 +1,5 @@
 # Things to do to get set up in the lab
 
-1. Create a GitHub account if you don't have one and get added to the [lab github](https://github.com/theunissenlab) by a current member. If you're reading this you probably already have access.
-
 1. Bookmark this wiki: [https://github.com/theunissenlab/lab-documentation/wiki](https://github.com/theunissenlab/lab-documentation/wiki)
 
 1. Get added to [Slack](https://theunissenlab.slack.com). Ask Bill or Kevin or Lily. Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
